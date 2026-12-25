@@ -1,0 +1,19 @@
+/* Videos and games on the portfolio: cards in the site's existing look, and the player window. Loaded after the main stylesheet. */
+.videos{gap:32px 20px}
+.video-open{appearance:none;position:relative;display:block;width:100%;aspect-ratio:4/5;padding:0;border:1px solid var(--border);border-radius:var(--radius-card);background:#0a0a0a;box-shadow:var(--shadow);overflow:hidden;cursor:pointer;color:#fff;text-decoration:none}
+.video-open img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.card:hover .video-open img{transform:scale(1.035)}
+.player{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0a0a0a;color:#fff}
+.player::backdrop{background:#0a0a0a}
+.player-in{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr)}
+.player-top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px}
+.player-top h2{font-size:1.05rem;font-weight:500;line-height:1.35}
+.player-close{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid #ffffff40;border-radius:999px;background:none;color:#fff;font-size:.95rem;cursor:pointer}
+.player-close:hover{background:#ffffff1f}
+.player :focus-visible{outline-color:#fff}
+.player-stage{min-height:0;display:grid;place-items:center;padding:0 12px 16px}
+.player video{display:block;width:100%;height:100%;min-height:0;object-fit:contain;background:#0a0a0a}
+html:has(.player[open]){overflow:hidden}
+@media (width>=768px){.videos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (width<768px){.video-open{aspect-ratio:1/1}}
+@media (prefers-reduced-motion:reduce){.video-open img{transition:none}.card:hover .video-open img{transform:none}}

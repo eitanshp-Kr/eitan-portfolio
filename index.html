@@ -9,6 +9,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <script type="module" crossorigin src="/eitan-portfolio/assets/main-FEd6vdPr.js"></script>
   <link rel="stylesheet" crossorigin href="/eitan-portfolio/assets/main-DhskSQYb.css">
+  <link rel="stylesheet" href="assets/gallery.css">
 </head>
 <body>
 <a class="skip" href="#content">דילוג לתוכן</a>
@@ -58,6 +59,43 @@
       </li>
     </ul>
   </section>
+  <section class="section wrap" id="videos" aria-labelledby="videos-title">
+    <div class="section-head">
+      <h2 id="videos-title">סרטונים</h2>
+    </div>
+    <ul class="cards videos">
+      <li class="card" data-video>
+        <a class="video-open" href="videos/bots-film.mp4">
+          <img style="object-position:50% 88%" src="covers/video-bots-film.webp" width="720" height="1280" alt="יד ענקית יורדת אל שלושת הבוטים ברחוב בניו יורק" loading="lazy">
+        </a>
+        <div class="card-copy">
+          <h3>סרטון הבוטים המלא <span class="badge" dir="ltr">2:58</span></h3>
+          <p>שלושה בוטים נלחמים על אוצר ומגלים שמחכה להם חוזה עבודה. מתחיל באנימה ונגמר ברחובות ניו יורק.</p>
+          <a class="demo-link video-link" href="videos/bots-film.mp4" aria-label="לצפייה: סרטון הבוטים המלא">לצפייה</a>
+        </div>
+      </li>
+      <li class="card" data-video>
+        <a class="video-open" href="videos/bots-anime-tall.mp4" data-wide="videos/bots-anime-wide.mp4" data-wide-poster="covers/video-bots-anime-wide.webp">
+          <img style="object-position:50% 45%" src="covers/video-bots-anime.webp" width="720" height="1280" alt="שלושת הבוטים על גג בלילה גשום, מעליהם תיבת אוצר" loading="lazy">
+        </a>
+        <div class="card-copy">
+          <h3>קרב על הגג <span class="badge" dir="ltr">0:49</span></h3>
+          <p>אנימה בסגנון משחק: קרב חרבות על תיבת אוצר, עם סוף במשרד.</p>
+          <a class="demo-link video-link" href="videos/bots-anime-tall.mp4" aria-label="לצפייה: קרב על הגג">לצפייה</a>
+        </div>
+      </li>
+      <li class="card" data-video>
+        <a class="video-open" href="videos/bots-game-promo.mp4">
+          <img style="object-position:50% 6%" src="covers/video-bots-promo.webp" width="720" height="1280" alt="הבוט הכתום נלחם ביד ענקית בעולם של פיקסלים" loading="lazy">
+        </a>
+        <div class="card-copy">
+          <h3>סרטון התדמית <span class="badge" dir="ltr">0:45</span></h3>
+          <p>הצצה למשחק הבוטים: הקרבות, הנפילה מהבניין והבריחה אל החוף.</p>
+          <a class="demo-link video-link" href="videos/bots-game-promo.mp4" aria-label="לצפייה: סרטון התדמית">לצפייה</a>
+        </div>
+      </li>
+    </ul>
+  </section>
   <section class="section wrap" aria-labelledby="stack-title">
     <h2 id="stack-title">טכנולוגיות</h2>
     <ul class="stack">
@@ -70,5 +108,17 @@
     </ul>
   </section>
 </main>
+<dialog class="player" id="player" aria-labelledby="player-title">
+  <div class="player-in">
+    <div class="player-top">
+      <h2 id="player-title"></h2>
+      <button type="button" class="player-close">סגירה</button>
+    </div>
+    <div class="player-stage">
+      <video controls playsinline preload="none"></video>
+    </div>
+  </div>
+</dialog>
+<script type="module" src="assets/gallery.js"></script>
 </body>
 </html>
