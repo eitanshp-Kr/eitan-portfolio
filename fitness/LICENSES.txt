@@ -1,0 +1,68 @@
+Fitness app demo: credits and licences
+======================================
+
+3D body models (app/male.js and app/female.js; GLB files kept as base64 text)
+-----------------------------------------------------------------------------
+Licence of this file: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+Full text: CC-BY-SA-4.0.txt  (https://creativecommons.org/licenses/by-sa/4.0/)
+You may copy, redistribute and adapt it, also commercially, if you give this credit, say what you changed, and share your adaptation under the same licence.
+
+Credit
+------
+Ecorche (Écorché) by Charleeh, https://github.com/Charleeh/ecorche (model licensed CC BY-SA 4.0).
+Based on:
+- BodyParts3D, (c) The Database Center for Life Science, licensed under CC Attribution 4.0 International
+  (the original OBJ files carry CC Attribution-Share Alike 2.1 Japan), https://dbarchive.biosciencedbc.jp/en/bodyparts3d/
+- Z-Anatomy by Gauthier Kervyn, CC BY-SA 4.0, https://www.z-anatomy.com/
+
+Changes made for this app (the file is NOT the original Ecorche model)
+----------------------------------------------------------------------
+1. Kept the superficial muscles and the deep muscles that show; dropped bones, face muscles, hand and foot intrinsic muscles, retinacula, linea alba.
+2. Merged left and right, and all muscles of one app region, into one mesh per region (26 muscle meshes; v2 = bodymap.v2.glb, v15a: the hip abductors gluteus medius / minimus + tensor fasciae latae are their own region, the rhomboids and the deep spinal muscles (multifidus, semispinalis, longissimus capitis/cervicis, quadratus lumborum) were added to the trapezius / erector regions); split the rectus abdominis into an upper and a lower part; cut the external oblique sheath away over the rectus.
+3. Simplified (quadric decimation) from 454k to 82k triangles; positions stored as 16-bit integers (KHR_mesh_quantization); no normals, textures or compression.
+4. Added a generated skin shell (voxelised, smoothed, decimated) so the figure has a head and hands outline.
+5. Each region mesh carries its app muscle group/part in the node "extras".
+6. The female figure is a reshaped version of the same model, with procedural hair, under the same licence (CC BY-SA 4.0).
+
+three.js
+--------
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Lucide icons
+------------
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT).
+All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+SQLite Wasm (@sqlite.org/sqlite-wasm)
+-------------------------------------
+SQLite is in the public domain; the JavaScript wrapper is licensed Apache-2.0. https://sqlite.org/copyright.html
+
+Fonts
+-----
+Karantina, Saira Condensed, IBM Plex Sans Hebrew: SIL Open Font License 1.1, https://openfontlicense.org
