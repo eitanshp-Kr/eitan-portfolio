@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ESCAPE THE 8 TO 5</title>
+<meta name="description" content="Escape the 8 to 5: a fighting game with a story, for a computer and a keyboard.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#05060f">
+<link rel="stylesheet" href="fonts.css">
+<style>
+html,body{margin:0;height:100%;position:fixed;inset:0;overscroll-behavior:none;background:#05060f;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#game{position:fixed;inset:0}
+canvas{display:block;touch-action:none}
+#turn{position:fixed;inset:0;z-index:10;background:#05060f;display:none;flex-direction:column;align-items:center;justify-content:center;gap:18px;color:#fff;font:400 30px "Bangers","Impact",sans-serif;text-align:center;letter-spacing:1px}
+#turn button{font:400 20px "Bangers","Impact",sans-serif;letter-spacing:1px;color:#cfd6ff;background:none;border:2px solid #5a648f;border-radius:12px;padding:8px 18px}
+#back,#pc a{font:700 15px/1 Arial,sans-serif;color:#e6eaff;text-decoration:none;border:1px solid #5a648f;border-radius:999px;padding:10px 16px;background:rgba(5,6,15,.72)}
+#back{position:fixed;top:18px;right:18px;z-index:9;display:none}#back:hover,#pc a:hover{border-color:#fff}#back:focus-visible,#pc :focus-visible{outline:3px solid #7dfcff;outline-offset:3px}
+#pc{position:fixed;inset:0;z-index:11;display:none;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;box-sizing:border-box;background:#05060f;color:#fff;font:400 18px/1.6 Arial,sans-serif;text-align:center;touch-action:auto}
+#pc h1{margin:0;font-size:26px;line-height:1.3}#pc p{margin:0;max-width:30ch}#pc button{font:700 15px/1 Arial,sans-serif;color:#cfd6ff;background:none;border:0;padding:12px;text-decoration:underline}
+.warm{position:absolute;opacity:0;font-family:"Bangers"}
+</style>
+</head>
+<body>
+<span class="warm">8 TO 5</span>
+<div id="game"></div>
+<div id="turn"><canvas id="turn-bot" width="260" height="220"></canvas><div>TURN YOUR PHONE SIDEWAYS</div><button id="turn-go" type="button">PLAY ANYWAY</button></div>
+<a id="back" href="../../#games" dir="rtl">חזרה לתיק העבודות</a>
+<div id="pc" dir="rtl" lang="he"><h1>המשחק הזה בנוי למחשב</h1><p>פותחים את העמוד במחשב ומשחקים עם המקלדת.</p><a href="../../#games">חזרה לתיק העבודות</a><button id="pc-go" type="button">לנסות בכל זאת</button></div>
+<script src="vendor/phaser.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/art.js"></script>
+<script src="js/rig.js"></script>
+<script src="js/bot3d.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/sfx.js"></script>
+<script src="js/hand_data.js"></script>
+<script src="js/hand3d.js"></script>
+<script src="js/input.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/fight.js"></script>
+<script src="js/enemies.js"></script>
+<script src="js/specials.js"></script>
+<script src="js/boss_hand.js"></script>
+<script src="js/scenes.js"></script>
+<!-- worlds -->
+<script src="js/world_intro.js"></script>
+<script src="js/world_roof.js"></script>
+<script src="js/world_office.js"></script>
+<script src="js/world_ny.js"></script>
+<script src="js/world_pixels.js"></script>
+<script src="js/world_ending.js"></script>
+<script src="js/extras.js"></script>
+<!-- /worlds -->
+<script src="js/main.js"></script>
+<script src="js/computer.js"></script>
+</body>
+</html>
