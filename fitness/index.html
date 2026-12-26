@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>אפליקציית הכושר, דמו | איתן שפרלינג</title>
-<meta name="description" content="דמו של אפליקציית כושר למסך מחשב: מפת גוף תלת ממדית, אימונים, תזונה ומשקל. כל הנתונים מומצאים.">
+<meta name="description" content="דמו של אפליקציית כושר: מפת גוף תלת ממדית, אימונים, תזונה ומשקל. כל הנתונים מומצאים.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0B0D12">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -25,6 +25,9 @@ header p{color:var(--soft)}header p b{color:var(--ink);font-weight:600}
 .seg button[aria-pressed=true]{background:var(--on);color:var(--onink);font-weight:600}
 #who{min-height:44px;text-decoration:underline;text-underline-offset:4px;color:var(--soft)}
 iframe{flex:1;min-height:0;width:100%;border:0;display:block;background:var(--bg)}
+/* wider than a phone: the app stands upright in the middle, like a phone screen */
+@media (min-width:761px){iframe{--h:calc(100dvh - 54px - 2*var(--gap));--gap:clamp(12px,2.4vh,26px);flex:none;height:var(--h);width:clamp(360px,calc(var(--h)*.5),540px);margin:var(--gap) auto;border-radius:clamp(22px,3.4vh,36px);box-shadow:0 0 0 1px var(--line),0 24px 70px rgba(0,0,0,.35)}
+html[data-v=peaks] iframe{box-shadow:0 0 0 1px var(--line),0 24px 60px rgba(40,60,90,.2)}}
 dialog{margin:auto;width:min(640px,calc(100vw - 32px));max-height:84vh;overflow:auto;border:1px solid var(--line);border-radius:18px;padding:26px 28px;background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:rgba(5,8,14,.6)}dialog h2{font-size:22px;margin-bottom:10px}dialog p{margin-top:10px;color:var(--soft)}dialog p[dir=ltr]{text-align:left}dialog a{color:var(--ink)}dialog button{margin-top:18px;min-height:44px;padding:0 20px;border-radius:10px;background:var(--on);color:var(--onink);font-weight:600}
 @media (max-width:760px){header{flex-wrap:wrap;font-size:14px;padding-block:6px}header{gap:2px 14px}header p{margin-inline-start:auto;font-size:12.5px}header p b,header p span{display:none}.end{width:100%;margin:0;justify-content:space-between}.seg button{padding:0 11px}.end{gap:10px}}
